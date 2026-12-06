@@ -13,6 +13,8 @@
   <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0a7bbb">
   <img alt="Language: C" src="https://img.shields.io/badge/language-C11-555555">
   <img alt="Dependencies: none" src="https://img.shields.io/badge/dependencies-none-brightgreen">
+  <img alt="Size: 563 KB" src="https://img.shields.io/badge/size-563%20KB-informational">
+  <img alt="Memory: about 3 MB" src="https://img.shields.io/badge/memory-~3%20MB-informational">
 </p>
 
 <p align="center">
@@ -22,10 +24,12 @@
 ## Why Dolumen
 
 - **One slider per display.** Click the sun in the tray and a flyout shows every display by its real name, with its own slider. No hunting for the buttons on a monitor.
-- **One small program.** `Dolumen.exe` is a single native file. There is no runtime, framework or browser engine to install.
+- **Small and light.** `Dolumen.exe` is a single 563 KB file, and waiting in the tray it uses about 3 MB of memory. There is no runtime, framework or browser engine to install.
 - **Written from scratch.** The flyout, the icon and the installer are original code in this repository. Dolumen uses only Windows itself and the C standard library.
 - **Quick.** Monitors answer slowly, so Dolumen talks to them from a background thread and sends only the newest value while you drag. The slider never lags behind your hand.
 - **Private by design.** No telemetry. The only time it goes online is when you pick *Check for updates on GitHub*.
+
+*Sizes are the release files; memory is the "Commit size" column of Task Manager's Details tab, measured on Windows 11 (x64) with version 1.0.0.*
 
 ## Features
 

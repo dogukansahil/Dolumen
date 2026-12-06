@@ -14,6 +14,10 @@ Every change that reaches `main` is listed under *Unreleased* first. A release m
 
 ## [Unreleased]
 
+### Changed
+
+- README: the size of `Dolumen.exe` and the memory it uses in the tray, measured.
+
 ## [1.0.0] - 2026-12-06
 
 First release.
