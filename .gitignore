@@ -1,0 +1,16 @@
+# Build output
+/build/
+
+# Editors and IDEs
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Compiler and linker by-products outside build/
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
